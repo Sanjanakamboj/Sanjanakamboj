@@ -2,7 +2,7 @@
 
 I’m an aerospace engineer focused on aerodynamics, computational fluid dynamics and experimental testing. I use Python and MATLAB to study how flow, loads and design choices affect aircraft and spacecraft.
 
-[Résumé (PDF)](https://github.com/Sanjanakamboj/Resume/blob/main/Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/sanjana-rani/)
+[LinkedIn](https://www.linkedin.com/in/sanjana-rani/)
 
 ## Engineering projects
 
