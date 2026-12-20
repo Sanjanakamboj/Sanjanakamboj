@@ -10,11 +10,10 @@ I’m an aerospace engineer focused on aerodynamics, computational fluid dynamic
 | --- | --- | --- |
 | [Computational fluid dynamics](https://github.com/Sanjanakamboj/CFD) | Cylinder wakes, airfoil stall, nozzle flow and pressure inference | [Wake modes](https://github.com/Sanjanakamboj/CFD#cylinder-wake-modes) |
 | [Aerodynamics](https://github.com/Sanjanakamboj/Aerodynamics) | Wing theory, airfoil selection and boundary layers | [Formation flight](https://github.com/Sanjanakamboj/Aerodynamics#formation-flight) |
-| [Propulsion](https://github.com/Sanjanakamboj/Propulsion) | Turbomachinery, engine cycles and electric flight | [Axial turbine stage](https://github.com/Sanjanakamboj/Propulsion#axial-turbine-stage) |
+| [Propulsion](https://github.com/Sanjanakamboj/Propulsion) | Turbomachinery, electric flight and [valve reliability](https://github.com/Sanjanakamboj/Propulsion#propulsion-valve-failure-analysis) | [Axial turbine stage](https://github.com/Sanjanakamboj/Propulsion#axial-turbine-stage) |
 | [Flight and sensing](https://github.com/Sanjanakamboj/Flight-and-Sensing) | Flight dynamics, navigation, attitude control and acoustics | [GPS outages](https://github.com/Sanjanakamboj/Flight-and-Sensing#gps-and-inertial-navigation) |
-| [Mission design](https://github.com/Sanjanakamboj/Mission-Design) | Transfer windows, orbital manoeuvres and satellite coverage | [Earth to Mars](https://github.com/Sanjanakamboj/Mission-Design#earth-to-mars-transfer) |
-| [Structures](https://github.com/Sanjanakamboj/Structures) | Composite materials, fatigue, buckling and vibrations | [Wing spar sizing](https://github.com/Sanjanakamboj/Structures#wing-spar) |
-| [Spacecraft systems](https://github.com/Sanjanakamboj/Spacecraft-Systems) | Power, communications, thermal control and reliability | [Power budget](https://github.com/Sanjanakamboj/Spacecraft-Systems#small-satellite-power-budget) |
+| [Mission design](https://github.com/Sanjanakamboj/Mission-Design) | Orbits, coverage, [power](https://github.com/Sanjanakamboj/Mission-Design#small-satellite-power-budget), [communications](https://github.com/Sanjanakamboj/Mission-Design#x-band-link-budget) and [thermal control](https://github.com/Sanjanakamboj/Mission-Design#spacecraft-thermal-balance) | [Earth to Mars](https://github.com/Sanjanakamboj/Mission-Design#earth-to-mars-transfer) |
+| [Structures](https://github.com/Sanjanakamboj/Structures) | Composites, fatigue, buckling and [thermal protection](https://github.com/Sanjanakamboj/Structures#thermal-protection-materials) | [Wing spar sizing](https://github.com/Sanjanakamboj/Structures#wing-spar) |
 
 ## A closer look at the cylinder wake
 
